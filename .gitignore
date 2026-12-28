@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+scripts/_report.typ
+# answers and predictions of single people: fetch_data.py and the commands in the README bring them back
+data/
+results/pool.csv
+results/unseen.csv
+results/mixed.csv
+results/latent.csv
